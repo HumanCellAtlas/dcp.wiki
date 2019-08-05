@@ -87,5 +87,5 @@ All UUIDs here reference metadata entities that currently must be in the same bu
 * `protocols` - the protocols that the process used to produce the output from the inputs
   * `protocol_type` - the type of the protocol
   * `protocol_id` - the UUID of the protocol
-  
-  
+
+Note that `links.json` contains no reference to the project UUID. We probably want this but to do that we need to resolve the question of whether the metadata entities are contained in the project (in which case `links.json` is not the most appropriate name) or whether each entity is linked to the project, though in this case one probably wants to avoid having a large number of links just to say that.
