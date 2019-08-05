@@ -69,7 +69,7 @@ An example:
 }
 ```
 
-All UUIDs here reference metadata entities that currently must be in the same bundle as the `links.json`. All the fields that can be in `links.json` are described below. They are also described in the `describedBy` schema.
+All UUIDs here reference metadata entities that currently must be in the same bundle as the `links.json`. All the fields that can be in `links.json` are described below. They are also described in the `describedBy` schema but I think it's worth repeating here for clarity.
 
 `describedBy` - the URL of the schema that describes this JSON.
 
