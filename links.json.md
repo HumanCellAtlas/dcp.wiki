@@ -1,5 +1,7 @@
-# Why this page?
-`links.json` is a file in a bundle that describes the links between metadata entities in that bundle. There doesn't seem to be any written description of this in the DCP so this page attempts to do that. It may be wrong so please suggest/make corrections as required.
+# Introduction
+`links.json` is a file in a bundle that describes the links between metadata entities in that bundle. Every bundle will contains a `links.json`.
+
+There doesn't seem to be any written description of `links.json` in the DCP so this page attempts to do that. It may be wrong so please suggest/make corrections as required.
 
 # links.json
 An example:
